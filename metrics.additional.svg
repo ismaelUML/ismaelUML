@@ -34,20 +34,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 34.3mb of code in 3419 edited files across 545 commits</small>
+                <small>estimation from 34.4mb of code in 3455 edited files across 553 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="104.84859746233411" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="104.84859746233411" y="0" width="99.538646467661" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="204.3872439299951" y="0" width="72.17609942231033" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="276.5633433523054" y="0" width="70.65363963439042" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="347.2169829866959" y="0" width="35.30067101058979" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="382.51765399728566" y="0" width="29.92736363657896" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="412.4450176338646" y="0" width="25.09048813474215" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="437.53550576860675" y="0" width="22.464494231393253" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="103.3142957833589" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="103.3142957833589" y="0" width="98.08204794279166" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="201.39634372615055" y="0" width="71.11991065864741" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="272.51625438479795" y="0" width="69.61972978208459" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="342.13598416688257" y="0" width="34.7840987329305" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="376.92008289981305" y="0" width="30.400094289201785" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="407.3201771890149" y="0" width="29.489421638438255" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="436.8095988274531" y="0" width="23.190401172546906" height="8" fill="#dea584"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -60,7 +60,7 @@
                             </div>
                             <small>
                                 <div>1.92 MB</div>
-                                <div>22.79%</div>
+                                <div>22.46%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -72,7 +72,7 @@
                             </div>
                             <small>
                                 <div>1.32 MB</div>
-                                <div>15.69%</div>
+                                <div>15.46%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -84,19 +84,19 @@
                             </div>
                             <small>
                                 <div>648 kB</div>
-                                <div>7.67%</div>
+                                <div>7.56%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Python
+                                HTML
                             </div>
                             <small>
-                                <div>460 kB</div>
-                                <div>5.45%</div>
+                                <div>549 kB</div>
+                                <div>6.41%</div>
                             </small>
                         </div>
                     </section>
@@ -110,7 +110,7 @@
                             </div>
                             <small>
                                 <div>1.83 MB</div>
-                                <div>21.64%</div>
+                                <div>21.32%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -122,19 +122,19 @@
                             </div>
                             <small>
                                 <div>1.30 MB</div>
-                                <div>15.36%</div>
+                                <div>15.13%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                HTML
+                                Python
                             </div>
                             <small>
-                                <div>549 kB</div>
-                                <div>6.51%</div>
+                                <div>566 kB</div>
+                                <div>6.61%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -145,8 +145,8 @@
                                 Rust
                             </div>
                             <small>
-                                <div>412 kB</div>
-                                <div>4.88%</div>
+                                <div>432 kB</div>
+                                <div>5.04%</div>
                             </small>
                         </div>
                     </section>
@@ -166,13 +166,8 @@
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                16
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 17
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -233,6 +228,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 29
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                30
                             </div>
                         </div>
                     </section>
@@ -242,13 +242,8 @@
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                16
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 17
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -309,6 +304,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 29
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                30
                             </div>
                         </div>
                     </section>
