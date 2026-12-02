@@ -21,13 +21,13 @@ jobs:
           filename: metrics.svg
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: ismaelUML
+          user: ismaowo
           template: classic
           config_timezone: America/Argentina/Buenos_Aires
           config_order: base.header, isocalendar, base.repositories, followup
           config_padding: 10%
           base: "header, repositories"
-          commits_authoring: ismaelUML, IvanCR48, cardozoivanismael@gmail.com
+          commits_authoring: ismaowo, ismaelUML, IvanCR48, cardozoivanismael@gmail.com
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_lines: yes
@@ -40,13 +40,13 @@ jobs:
           filename: metrics.additional.svg
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: ismaelUML
+          user: ismaowo
           template: classic
           config_timezone: America/Argentina/Buenos_Aires
           config_order: habits, languages, stargazers, topics
           config_padding: 10%
           base: ""
-          commits_authoring: ismaelUML, IvanCR48, cardozoivanismael@gmail.com
+          commits_authoring: ismaowo, ismaelUML, IvanCR48,  cardozoivanismael@gmail.com
           plugin_habits: yes
           plugin_habits_from: 100
           plugin_habits_days: 14
