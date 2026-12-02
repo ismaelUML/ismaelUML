@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="ismiowo — Systems and AI Tooling Developer">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A2F" />
+      <stop offset="52%" stop-color="#FF557A" />
+      <stop offset="100%" stop-color="#FF3D9A" />
+    </linearGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7A2F" stop-opacity="0" />
+      <stop offset="20%" stop-color="#FF7A2F" stop-opacity="0.9" />
+      <stop offset="80%" stop-color="#FF4D8D" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FF4D8D" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glowOrange" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#FF7A2F" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowPink" cx="84%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#FF4D8D" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.55" />
+    </pattern>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="228" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.6s ease-in-out infinite;
+    }
+    .fox-float {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Card background -->
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="230" fill="#0d1117" />
+    <rect width="900" height="230" fill="url(#dotGrid)" />
+    <rect width="900" height="230" fill="url(#glowOrange)" />
+    <rect width="900" height="230" fill="url(#glowPink)" />
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#accentGrad)" />
+
+    <!-- Decorative diagonal signal lines on the right -->
+    <g stroke="url(#accentGrad)" stroke-opacity="0.16" stroke-width="1" fill="none">
+      <path d="M 615 0 L 715 230" />
+      <path d="M 645 0 L 745 230" />
+      <path d="M 855 0 L 900 105" />
+    </g>
+
+    <!-- Status pill -->
+    <g transform="translate(46, 36)">
+      <rect x="0" y="0" width="292" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="15" cy="13" r="4" fill="#FF7A2F" class="pulse" />
+      <text x="28" y="17" fill="#c9d1d9" font-size="11" font-weight="600" letter-spacing="0.9" class="mono">SYSTEMS &amp; AI TOOLING · AR</text>
+    </g>
+
+    <!-- Main handle + playful :3 -->
+    <text x="46" y="128" fill="#f0f6fc" font-size="56" font-weight="800" letter-spacing="-1.5" class="sans">ismiowo</text>
+    <text x="288" y="126" fill="url(#accentGrad)" font-size="44" font-weight="700" filter="url(#softGlow)" class="mono">:3</text>
+
+    <!-- Accent underline -->
+    <rect x="48" y="140" width="210" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+    <!-- Sharp identity line -->
+    <text x="48" y="170" fill="#c9d1d9" font-size="15.5" font-weight="500" class="sans">
+      Ivan — building deterministic AI agent infra, native tools &amp; systems software.
+    </text>
+
+    <!-- Stack micro-tags -->
+    <g transform="translate(48, 188)" font-size="11.5" class="mono">
+      <text x="0" y="12" fill="#FF7A2F">Rust</text>
+      <text x="38" y="12" fill="#484f58">/</text>
+      <text x="52" y="12" fill="#FF6666">C++20</text>
+      <text x="98" y="12" fill="#484f58">/</text>
+      <text x="112" y="12" fill="#FF557A">TypeScript</text>
+      <text x="193" y="12" fill="#484f58">/</text>
+      <text x="207" y="12" fill="#FF4D8D">Python</text>
+      <text x="260" y="12" fill="#484f58">/</text>
+      <text x="274" y="12" fill="#FF7A2F">Win32 &amp; Qt 6</text>
+    </g>
+
+    <!-- Right-side geometric stylized fox emblem (sleek vector mark, not clip art) -->
+    <g transform="translate(748, 116)" class="fox-float">
+      <!-- Outer ambient ring -->
+      <circle cx="0" cy="0" r="72" fill="#161b22" fill-opacity="0.72" stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.55" />
+      <circle cx="0" cy="0" r="62" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="4 6" />
+
+      <!-- Geometric fox head & ears -->
+      <g filter="url(#softGlow)">
+        <!-- Left & right outer ears -->
+        <polygon points="-40,-10 -34,-50 -8,-24" fill="#161b22" stroke="url(#accentGrad)" stroke-width="2.2" stroke-linejoin="round" />
+        <polygon points="40,-10 34,-50 8,-24" fill="#161b22" stroke="url(#accentGrad)" stroke-width="2.2" stroke-linejoin="round" />
+        <!-- Inner ear highlights -->
+        <polygon points="-32,-16 -29,-39 -15,-23" fill="#FF7A2F" fill-opacity="0.38" />
+        <polygon points="32,-16 29,-39 15,-23" fill="#FF4D8D" fill-opacity="0.38" />
+
+        <!-- Cheek / head diamond silhouette -->
+        <polygon points="-40,-10 -14,-25 14,-25 40,-10 46,10 0,44 -46,10" fill="#161b22" stroke="url(#accentGrad)" stroke-width="2.2" stroke-linejoin="round" />
+
+        <!-- Cheek tuft accents -->
+        <path d="M -40 -6 L -22 10 L 0 42 L 22 10 L 40 -6" fill="none" stroke="#FF7A2F" stroke-opacity="0.28" stroke-width="1.2" />
+
+        <!-- Eyes (sharp happy glow) -->
+        <path d="M -23 2 Q -16 -5 -9 2" fill="none" stroke="#FF9E3D" stroke-width="2.6" stroke-linecap="round" />
+        <path d="M 9 2 Q 16 -5 23 2" fill="none" stroke="#FF4D8D" stroke-width="2.6" stroke-linecap="round" />
+
+        <!-- Nose + subtle :3 muzzle -->
+        <polygon points="-5,15 5,15 0,21" fill="url(#accentGrad)" />
+        <path d="M -8 24 Q -4 28 0 23 Q 4 28 8 24" fill="none" stroke="#f0f6fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+      </g>
+
+      <!-- Tiny paw-dot constellation near bottom-right of emblem -->
+      <g transform="translate(52, 48)" fill="url(#accentGrad)" opacity="0.85">
+        <ellipse cx="0" cy="4" rx="4.5" ry="3.5" />
+        <circle cx="-5.5" cy="-1.5" r="1.8" />
+        <circle cx="0" cy="-3.5" r="1.9" />
+        <circle cx="5.5" cy="-1.5" r="1.8" />
+      </g>
+    </g>
+
+    <!-- Bottom gradient hairline -->
+    <rect x="0" y="227" width="900" height="1.5" fill="url(#lineGrad)" />
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="898" height="228" rx="16" ry="16" fill="none" stroke="#30363d" stroke-width="1.2" />
+</svg>

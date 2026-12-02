@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="ismiowo — Systems and AI Tooling Developer">
+  <defs>
+    <linearGradient id="accentGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="52%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#DB2777" />
+    </linearGradient>
+
+    <linearGradient id="lineGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0" />
+      <stop offset="20%" stop-color="#EA580C" stop-opacity="0.85" />
+      <stop offset="80%" stop-color="#DB2777" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glowOrangeL" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#FF7A2F" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowPinkL" cx="84%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#FF4D8D" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dotGridL" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d0d7de" opacity="0.7" />
+    </pattern>
+
+    <clipPath id="cardClipL">
+      <rect x="1" y="1" width="898" height="228" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes pulseDotL {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes floatSlowL {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDotL 2.6s ease-in-out infinite;
+    }
+    .fox-float {
+      animation: floatSlowL 5.5s ease-in-out infinite;
+    }
+  </style>
+
+  <g clip-path="url(#cardClipL)">
+    <rect width="900" height="230" fill="#ffffff" />
+    <rect width="900" height="230" fill="url(#dotGridL)" />
+    <rect width="900" height="230" fill="url(#glowOrangeL)" />
+    <rect width="900" height="230" fill="url(#glowPinkL)" />
+
+    <rect x="0" y="0" width="900" height="3.5" fill="url(#accentGradL)" />
+
+    <g stroke="url(#accentGradL)" stroke-opacity="0.14" stroke-width="1" fill="none">
+      <path d="M 615 0 L 715 230" />
+      <path d="M 645 0 L 745 230" />
+      <path d="M 855 0 L 900 105" />
+    </g>
+
+    <!-- Status pill -->
+    <g transform="translate(46, 36)">
+      <rect x="0" y="0" width="292" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <circle cx="15" cy="13" r="4" fill="#EA580C" class="pulse" />
+      <text x="28" y="17" fill="#24292f" font-size="11" font-weight="600" letter-spacing="0.9" class="mono">SYSTEMS &amp; AI TOOLING · AR</text>
+    </g>
+
+    <!-- Main handle + :3 -->
+    <text x="46" y="128" fill="#1f2328" font-size="56" font-weight="800" letter-spacing="-1.5" class="sans">ismiowo</text>
+    <text x="288" y="126" fill="url(#accentGradL)" font-size="44" font-weight="700" class="mono">:3</text>
+
+    <rect x="48" y="140" width="210" height="3" rx="1.5" fill="url(#accentGradL)" />
+
+    <text x="48" y="170" fill="#424a53" font-size="15.5" font-weight="500" class="sans">
+      Ivan — building deterministic AI agent infra, native tools &amp; systems software.
+    </text>
+
+    <g transform="translate(48, 188)" font-size="11.5" font-weight="600" class="mono">
+      <text x="0" y="12" fill="#EA580C">Rust</text>
+      <text x="38" y="12" fill="#8c959f">/</text>
+      <text x="52" y="12" fill="#E11D48">C++20</text>
+      <text x="98" y="12" fill="#8c959f">/</text>
+      <text x="112" y="12" fill="#DB2777">TypeScript</text>
+      <text x="193" y="12" fill="#8c959f">/</text>
+      <text x="207" y="12" fill="#EA580C">Python</text>
+      <text x="260" y="12" fill="#8c959f">/</text>
+      <text x="274" y="12" fill="#DB2777">Win32 &amp; Qt 6</text>
+    </g>
+
+    <!-- Right-side geometric stylized fox emblem -->
+    <g transform="translate(748, 116)" class="fox-float">
+      <circle cx="0" cy="0" r="72" fill="#f6f8fa" fill-opacity="0.88" stroke="url(#accentGradL)" stroke-width="1.5" stroke-opacity="0.55" />
+      <circle cx="0" cy="0" r="62" fill="none" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 6" />
+
+      <g>
+        <polygon points="-40,-10 -34,-50 -8,-24" fill="#ffffff" stroke="url(#accentGradL)" stroke-width="2.2" stroke-linejoin="round" />
+        <polygon points="40,-10 34,-50 8,-24" fill="#ffffff" stroke="url(#accentGradL)" stroke-width="2.2" stroke-linejoin="round" />
+        <polygon points="-32,-16 -29,-39 -15,-23" fill="#EA580C" fill-opacity="0.28" />
+        <polygon points="32,-16 29,-39 15,-23" fill="#DB2777" fill-opacity="0.28" />
+
+        <polygon points="-40,-10 -14,-25 14,-25 40,-10 46,10 0,44 -46,10" fill="#ffffff" stroke="url(#accentGradL)" stroke-width="2.2" stroke-linejoin="round" />
+        <path d="M -40 -6 L -22 10 L 0 42 L 22 10 L 40 -6" fill="none" stroke="#EA580C" stroke-opacity="0.22" stroke-width="1.2" />
+
+        <path d="M -23 2 Q -16 -5 -9 2" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linecap="round" />
+        <path d="M 9 2 Q 16 -5 23 2" fill="none" stroke="#DB2777" stroke-width="2.6" stroke-linecap="round" />
+
+        <polygon points="-5,15 5,15 0,21" fill="url(#accentGradL)" />
+        <path d="M -8 24 Q -4 28 0 23 Q 4 28 8 24" fill="none" stroke="#24292f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+
+      <g transform="translate(52, 48)" fill="url(#accentGradL)" opacity="0.85">
+        <ellipse cx="0" cy="4" rx="4.5" ry="3.5" />
+        <circle cx="-5.5" cy="-1.5" r="1.8" />
+        <circle cx="0" cy="-3.5" r="1.9" />
+        <circle cx="5.5" cy="-1.5" r="1.8" />
+      </g>
+    </g>
+
+    <rect x="0" y="227" width="900" height="1.5" fill="url(#lineGradL)" />
+  </g>
+
+  <rect x="1" y="1" width="898" height="228" rx="16" ry="16" fill="none" stroke="#d0d7de" stroke-width="1.2" />
+</svg>

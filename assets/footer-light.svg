@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="ismiowo footer">
+  <defs>
+    <linearGradient id="fGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0" />
+      <stop offset="18%" stop-color="#EA580C" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#E11D48" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#DB2777" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pawGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#DB2777" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect width="900" height="84" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+
+  <path d="M 24 22 Q 225 4 450 22 T 876 22" fill="none" stroke="url(#fGradL)" stroke-width="2" />
+
+  <g transform="translate(88, 52) rotate(-14)" fill="url(#pawGradL)" opacity="0.5">
+    <ellipse cx="0" cy="4" rx="4.2" ry="3.2" />
+    <circle cx="-5" cy="-1.2" r="1.6" />
+    <circle cx="0" cy="-3.2" r="1.7" />
+    <circle cx="5" cy="-1.2" r="1.6" />
+  </g>
+  <g transform="translate(116, 46) rotate(12)" fill="url(#pawGradL)" opacity="0.8">
+    <ellipse cx="0" cy="4" rx="4.2" ry="3.2" />
+    <circle cx="-5" cy="-1.2" r="1.6" />
+    <circle cx="0" cy="-3.2" r="1.7" />
+    <circle cx="5" cy="-1.2" r="1.6" />
+  </g>
+
+  <text x="450" y="56" text-anchor="middle" fill="#57606a" font-size="12.5" class="mono">
+    shipped with caffeine, Rust &amp; <tspan fill="url(#pawGradL)" font-weight="700">:3</tspan> — <tspan fill="#1f2328">ismiowo</tspan>
+  </text>
+
+  <g transform="translate(784, 46) rotate(-12)" fill="url(#pawGradL)" opacity="0.8">
+    <ellipse cx="0" cy="4" rx="4.2" ry="3.2" />
+    <circle cx="-5" cy="-1.2" r="1.6" />
+    <circle cx="0" cy="-3.2" r="1.7" />
+    <circle cx="5" cy="-1.2" r="1.6" />
+  </g>
+  <g transform="translate(812, 52) rotate(14)" fill="url(#pawGradL)" opacity="0.5">
+    <ellipse cx="0" cy="4" rx="4.2" ry="3.2" />
+    <circle cx="-5" cy="-1.2" r="1.6" />
+    <circle cx="0" cy="-3.2" r="1.7" />
+    <circle cx="5" cy="-1.2" r="1.6" />
+  </g>
+</svg>
