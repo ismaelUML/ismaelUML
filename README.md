@@ -94,25 +94,6 @@ $ cat now.log
 
 ---
 
-### Telemetry & Metrics
-
-<!-- Real-Time GitHub Stats Cards (Unified Sunset Orange + Hot Pink on #0d1117) -->
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ismiowo&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF7A2F&icon_color=FF4D8D&text_color=c9d1d9&ring_color=FF4D8D" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ismiowo&hide_border=true&background=0d1117&ring=FF4D8D&fire=FF7A2F&currStreakNum=FF7A2F&currStreakLabel=FF4D8D&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" width="49%" alt="GitHub Streak" />
-</p>
-
-<details open>
-  <summary><strong>Deep-Dive Metrics</strong> (Lowlighter Overview &amp; Languages)</summary>
-  <br />
-  <p align="center">
-    <img alt="Metrics Overview" src="./metrics.svg" width="49%" />
-    <img alt="Metrics Deep Dive" src="./metrics.additional.svg" width="49%" />
-  </p>
-</details>
-
----
-
 ### Core Stack
 
 <p align="center">
