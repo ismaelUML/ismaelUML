@@ -7,9 +7,10 @@ on:
   workflow_dispatch:
   push:
     branches: ["main"]
-    # only auto-run on push when this workflow changes so random README edits don't burn a run
+    # only auto-run on push when the workflow or cross-fade script changes
     paths:
       - ".github/workflows/profile-3d.yml"
+      - ".github/scripts/build-crossfade-3d.mjs"
 
 permissions:
   contents: write
@@ -26,6 +27,9 @@ jobs:
           # reuse METRICS_TOKEN if present so private contributions actually show up
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+
+      - name: Build CSS cross-fade SVGs
+        run: node .github/scripts/build-crossfade-3d.mjs
 
       - name: Commit & Push
         run: |
