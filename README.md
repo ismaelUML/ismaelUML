@@ -17,7 +17,7 @@ ivan (ismiowo) :3 — systems & AI tooling developer · Argentina
 $ cat now.log
 > shipping deterministic infrastructure for AI coding agents & native desktop/mobile tools
 > current stack : Rust (PyO3, tree-sitter, rayon) · C++20 / Qt 6 · TypeScript · Python · Win32
-> main profile  : github.com/ismaelUML
+> repos         : github.com/ismiowo?tab=repositories
 ```
 
 <p align="center">
@@ -130,7 +130,7 @@ $ cat now.log
 
 <!-- Custom Footer Banner (Auto Dark / Light) -->
 <p align="center">
-  <a href="https://github.com/ismaelUML">
+  <a href="https://github.com/ismiowo">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
