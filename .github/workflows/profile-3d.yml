@@ -1,0 +1,40 @@
+name: GitHub-Profile-3D-Contrib
+
+on:
+  schedule:
+    # 03:00 UTC = midnight in Argentina, staggered 3h after metrics.yml so they don't fight over git push
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    # only auto-run on push when this workflow changes so random README edits don't burn a run
+    paths:
+      - ".github/workflows/profile-3d.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-3d-contrib
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          # reuse METRICS_TOKEN if present so private contributions actually show up
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit & Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update 3D contribution graph - [skip ci]"
+            # metrics.yml also fires on pushes to main, so rebase before pushing to avoid a race
+            git pull --rebase origin main
+            git push
+          fi

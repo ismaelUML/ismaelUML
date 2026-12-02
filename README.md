@@ -30,6 +30,17 @@
 
 ---
 
+<!-- 3D Isometric Contribution Graph (Auto Dark/Light) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-south-season-animate.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
 <!-- Real-Time GitHub Stats Cards (Dark + Purple Theme) -->
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=ismiowo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1e1e1e&title_color=A855F7&icon_color=007acc&text_color=cccccc" width="49%" alt="GitHub Stats" />
