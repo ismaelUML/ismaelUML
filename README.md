@@ -83,12 +83,12 @@ $ cat now.log
 
 ### 3D Contribution Skyline
 
-<!-- 3D Isometric Contribution Graph (Auto Dark / Light) -->
+<!-- 3D Isometric Contribution Graph (Auto Dark / Light, Live CSS Cross-Fade) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-south-season-animate.svg" />
-    <img alt="3D Isometric Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-cycle-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-cycle-light.svg" />
+    <img alt="3D Isometric Contribution Graph" src="./profile-3d-contrib/profile-cycle-dark.svg" width="100%" />
   </picture>
 </p>
 
